@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>티나뚜부 생활템 링크 모음 | 부산·생활 꿀팁</title>
+<meta name="description" content="유튜브 티나뚜부(@tinaddubu)에서 소개한 생활템 제휴 링크를 한곳에 모은 페이지입니다.">
+<meta name="theme-color" content="#0b1437">
+<meta property="og:title" content="티나뚜부 생활템 링크 모음">
+<meta property="og:description" content="영상에서 소개한 생활템, 여기서 바로 보러가세요.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --navy:#0b1437;
+  --navy-2:#111d4a;
+  --navy-3:#17265c;
+  --pink:#ffd3e4;
+  --pink-2:#ff9fc6;
+  --neon:#e8ff3f;
+  --neon-2:#f4ff85;
+  --text:#f5f7ff;
+  --muted:#a9b4d8;
+  --line:rgba(255,211,228,.16);
+  --radius:20px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",Malgun Gothic,system-ui,sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(1100px 520px at 85% -8%, rgba(255,159,198,.20), transparent 62%),
+    radial-gradient(900px 520px at -10% 12%, rgba(232,255,63,.10), transparent 60%),
+    var(--navy);
+  background-attachment:fixed;
+  line-height:1.5;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 48px}
+a{color:inherit;text-decoration:none}
+
+/* ---------- header ---------- */
+header.hero{padding:30px 4px 18px}
+.chan{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:7px 13px;border-radius:999px;
+  background:rgba(255,211,228,.10);border:1px solid var(--line);
+  color:var(--pink);font-weight:700;font-size:13px;letter-spacing:-.01em;
+}
+.chan .dot{width:8px;height:8px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon)}
+h1{
+  margin:16px 0 8px;font-weight:900;font-size:clamp(30px,8.4vw,42px);
+  line-height:1.14;letter-spacing:-.035em;
+}
+h1 .hl{color:var(--neon);}
+h1 .pink{color:var(--pink-2);}
+.sub{margin:0;color:var(--muted);font-size:15px;letter-spacing:-.01em}
+
+.notice{
+  margin:16px 0 0;padding:13px 15px;border-radius:14px;
+  background:linear-gradient(135deg, rgba(255,211,228,.14), rgba(255,211,228,.05));
+  border:1px solid rgba(255,211,228,.30);
+  font-size:12.5px;line-height:1.55;color:#ffe9f2;
+  display:flex;gap:9px;align-items:flex-start;
+}
+.notice .ico{flex:0 0 auto;font-size:14px;line-height:1.35}
+
+/* ---------- controls ---------- */
+.controls{position:sticky;top:0;z-index:20;margin:16px -16px 8px;padding:12px 16px 12px;
+  background:linear-gradient(180deg, rgba(11,20,55,.96) 72%, rgba(11,20,55,0));
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);}
+.search{position:relative}
+.search input{
+  width:100%;height:48px;border-radius:999px;border:1.5px solid rgba(255,211,228,.30);
+  background:var(--navy-2);color:var(--text);font:inherit;font-size:15px;font-weight:600;
+  padding:0 46px 0 44px;outline:none;transition:border-color .15s, box-shadow .15s;
+}
+.search input::placeholder{color:#7f8bb5;font-weight:500}
+.search input:focus{border-color:var(--neon);box-shadow:0 0 0 3px rgba(232,255,63,.16)}
+.search .mag{position:absolute;left:16px;top:50%;transform:translateY(-50%);font-size:16px;opacity:.85}
+.search .clear{
+  position:absolute;right:8px;top:50%;transform:translateY(-50%);
+  width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.08);
+  color:var(--pink);font-size:16px;cursor:pointer;display:none;
+}
+.search.has-val .clear{display:block}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none;-ms-overflow-style:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;border:1.5px solid rgba(255,211,228,.24);background:rgba(17,29,74,.85);
+  color:var(--pink);border-radius:999px;padding:8px 14px;font:inherit;font-size:13.5px;font-weight:800;
+  letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
+  transition:background .15s,color .15s,border-color .15s,transform .1s;
+}
+.chip .cnt{font-size:11.5px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.08);border-radius:999px;padding:1px 7px}
+.chip:active{transform:scale(.97)}
+.chip.active{background:var(--neon);color:var(--navy);border-color:var(--neon);box-shadow:0 4px 16px rgba(232,255,63,.25)}
+.chip.active .cnt{color:var(--navy);background:rgba(11,20,55,.14)}
+
+/* ---------- list ---------- */
+.meta{display:flex;align-items:center;justify-content:space-between;padding:12px 4px 4px;color:var(--muted);font-size:13px;font-weight:600}
+.meta b{color:var(--neon)}
+.list{display:grid;gap:14px;margin-top:8px}
+
+.card{
+  background:linear-gradient(160deg, var(--navy-3) 0%, var(--navy-2) 70%);
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 16px 14px;
+  box-shadow:0 10px 26px rgba(3,8,30,.35);
+}
+.card-new{
+  border-color:rgba(232,255,63,.62);
+  box-shadow:0 0 0 1px rgba(232,255,63,.28), 0 12px 30px rgba(3,8,30,.45), 0 0 34px rgba(232,255,63,.10);
+  background:linear-gradient(160deg, #1a2b68 0%, #131f4d 70%);
+}
+.card-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-bottom:11px}
+.round{
+  display:inline-flex;align-items:center;gap:6px;
+  font-size:12px;font-weight:800;letter-spacing:-.01em;color:var(--pink);
+  background:rgba(255,211,228,.12);border:1px solid rgba(255,211,228,.22);
+  border-radius:999px;padding:4px 10px;
+}
+.round-new{background:var(--neon);color:var(--navy);border-color:var(--neon);font-weight:900}
+.round-new::before{content:"✦";}
+.badges{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end}
+.badge{font-size:11px;font-weight:800;letter-spacing:-.01em;border-radius:8px;padding:3px 8px}
+.badge.cat{background:rgba(255,159,198,.16);color:var(--pink);border:1px solid rgba(255,159,198,.28)}
+.badge.free{background:rgba(232,255,63,.14);color:var(--neon);border:1px solid rgba(232,255,63,.36)}
+
+.card-main{display:flex;gap:12px;align-items:flex-start}
+.thumb{
+  flex:0 0 auto;width:50px;height:50px;border-radius:15px;
+  display:grid;place-items:center;font-size:25px;
+  background:linear-gradient(140deg, rgba(255,211,228,.22), rgba(255,159,198,.10));
+  border:1px solid rgba(255,211,228,.22);
+}
+.body{min-width:0;flex:1}
+.name{margin:2px 0 6px;font-size:16.5px;font-weight:800;line-height:1.36;letter-spacing:-.02em;color:#fff}
+.desc{margin:0;font-size:13px;line-height:1.55;color:var(--muted);letter-spacing:-.01em}
+
+.price-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-top:14px;padding-top:12px;border-top:1px dashed rgba(255,211,228,.18)}
+.pricing{min-width:0}
+.sale{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.sale .orig{font-size:12.5px;color:#7b87b3;font-weight:600;text-decoration-thickness:1.5px}
+.sale .price{font-size:17px;font-weight:800;color:var(--pink);letter-spacing:-.02em}
+.max{display:flex;align-items:baseline;gap:7px;margin-top:2px}
+.max-label{font-size:11px;font-weight:800;color:var(--navy);background:var(--pink);border-radius:6px;padding:1px 6px;transform:translateY(-2px)}
+.max-val{font-size:22px;font-weight:900;color:var(--neon);letter-spacing:-.03em;line-height:1.15}
+
+.go{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;justify-content:center;
+  background:var(--neon);color:var(--navy);font-weight:900;font-size:14.5px;letter-spacing:-.01em;
+  padding:12px 16px;border-radius:14px;white-space:nowrap;
+  box-shadow:0 5px 16px rgba(232,255,63,.22);
+  transition:transform .1s, background .15s;
+}
+.go:hover{background:var(--neon-2)}
+.go:active{transform:scale(.97)}
+.go span{font-size:15px}
+
+.empty{display:none;text-align:center;padding:46px 12px 30px;color:var(--muted)}
+.empty .big{font-size:38px;margin-bottom:8px}
+.empty b{display:block;color:var(--pink);font-size:16px;margin-bottom:4px}
+.empty.show{display:block}
+
+/* ---------- footer ---------- */
+footer{margin-top:34px;padding:20px 4px 8px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;line-height:1.65}
+footer .links{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+footer .links a{
+  display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;
+  background:rgba(255,211,228,.09);border:1px solid var(--line);color:var(--pink);font-weight:800;font-size:13px;
+}
+footer p{margin:6px 0}
+footer .fine{color:#7f8bb5;font-size:11.5px;margin-top:12px}
+
+@media (max-width:380px){
+  .go{padding:11px 12px;font-size:13.5px}
+  .max-val{font-size:20px}
+  .thumb{width:44px;height:44px;font-size:22px;border-radius:13px}
+}
+@media (min-width:700px){
+  .wrap{padding:0 24px 60px}
+  .controls{margin:16px -24px 8px;padding:12px 24px}
+  .list{grid-template-columns:1fr 1fr}
+  .card-new{grid-column:1 / -1}
+  .card-new .name{font-size:18px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <a class="chan" href="https://www.youtube.com/@tinaddubu" target="_blank" rel="noopener"><span class="dot"></span>티나뚜부 | 부산·생활 꿀팁 · YouTube</a>
+    <h1>영상에서 본 <span class="hl">생활템</span>,<br><span class="pink">여기서 바로</span> 보러가세요</h1>
+    <p class="sub">유튜브에서 소개한 생활템을 최신순으로 모았어요. 총 31개.</p>
+    <div class="notice" role="note"><span class="ico">ℹ️</span><span>이 페이지의 일부 링크는 카카오톡 선물하기 큐레이터 활동의 일환으로, 일정액의 수수료를 제공받습니다.</span></div>
+  </header>
+
+  <div class="controls">
+    <div class="search" id="searchBox">
+      <span class="mag" aria-hidden="true">🔍</span>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off"
+             placeholder="상품 검색 (예: 딸기, 가습기, 다이어리)" aria-label="상품 검색">
+      <button class="clear" id="clearBtn" type="button" aria-label="검색어 지우기">✕</button>
+    </div>
+    <div class="chips" id="chips" role="tablist" aria-label="카테고리">
+      <button class="chip active" type="button" data-cat="all">전체 <span class="cnt">31</span></button><button class="chip" type="button" data-cat="gift">연말 선물 <span class="cnt">7</span></button><button class="chip" type="button" data-cat="home">겨울 홈케어 <span class="cnt">14</span></button><button class="chip" type="button" data-cat="living">살림/주방 <span class="cnt">11</span></button><button class="chip" type="button" data-cat="desk">책상템 <span class="cnt">7</span></button>
+    </div>
+  </div>
+
+  <div class="meta"><span id="count"></span><span>최신 회차가 맨 위 ✦</span></div>
+
+  <main class="list" id="list">
+<article class="card card-new" data-tags='["gift"]' data-key="온브릭스 프리미엄 금실 딸기 750g (24~35과/특품) 당도 12.5 brix 이상 · 복숭아 향 · 해피 홀리데이 스페셜 패키지 · 개별 완충 포장 연말 선물 12회차">
+  <div class="card-top">
+    <span class="round round-new">NEW · 12/28</span>
+    <span class="badges"><span class="badge cat">연말 선물</span><span class="badge free">무료배송</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🍓</div>
+    <div class="body">
+      <h3 class="name">온브릭스 프리미엄 금실 딸기 750g (24~35과/특품)</h3>
+      <p class="desc">당도 12.5 brix 이상 · 복숭아 향 · 해피 홀리데이 스페셜 패키지 · 개별 완충 포장</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">33,900원</s><span class="price">30,000원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">27,000원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/rkAPrIqj?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card card-new" data-tags='["gift"]' data-key="한우맘 1++등급 한우 구이 3종 400g (등심 200g + 차돌 150g + 살치 50g) 등심·차돌·살치 세 부위 · haccp 인증 · 국내산 (제주/도서산간 배송 불가) 연말 선물 12회차">
+  <div class="card-top">
+    <span class="round round-new">NEW · 12/28</span>
+    <span class="badges"><span class="badge cat">연말 선물</span><span class="badge free">무료배송</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🥩</div>
+    <div class="body">
+      <h3 class="name">한우맘 1++등급 한우 구이 3종 400g (등심 200g + 차돌 150g + 살치 50g)</h3>
+      <p class="desc">등심·차돌·살치 세 부위 · HACCP 인증 · 국내산 (제주/도서산간 배송 불가)</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">53,900원</s><span class="price">49,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">42,210원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/K4b9kxlu?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["gift", "desk"]' data-key="퍼니메이드 클러치 오거나이저 + 다이어리 선물세트 (만년형) 클러치를 열면 만년형 다이어리 · 포켓 4개 + 펜 홀더 · 8색 · 무료 각인 + 선물박스 포장 연말 선물 책상템 11회차">
+  <div class="card-top">
+    <span class="round">11회차 · 12/27</span>
+    <span class="badges"><span class="badge cat">연말 선물</span><span class="badge cat">책상템</span><span class="badge free">무료배송</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">👝</div>
+    <div class="body">
+      <h3 class="name">퍼니메이드 클러치 오거나이저 + 다이어리 선물세트 (만년형)</h3>
+      <p class="desc">클러치를 열면 만년형 다이어리 · 포켓 4개 + 펜 홀더 · 8색 · 무료 각인 + 선물박스 포장</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">21,000원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">18,900원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/50TB0aYf?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["gift", "desk"]' data-key="퍼니메이드 가죽 만년형 타임트래커 6공 다이어리 a6 (속지 포함) 6공 바인더 + 타임플래너 속지 포함 · 7색 · 무료 각인 + 선물포장 연말 선물 책상템 11회차">
+  <div class="card-top">
+    <span class="round">11회차 · 12/27</span>
+    <span class="badges"><span class="badge cat">연말 선물</span><span class="badge cat">책상템</span><span class="badge free">무료배송</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">📔</div>
+    <div class="body">
+      <h3 class="name">퍼니메이드 가죽 만년형 타임트래커 6공 다이어리 A6 (속지 포함)</h3>
+      <p class="desc">6공 바인더 + 타임플래너 속지 포함 · 7색 · 무료 각인 + 선물포장</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">19,800원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">17,820원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/0oqBosfH?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="프로젝트슬립 여배우pick 양면안대 빅사이즈 수면안대 시원한 쿨 / 포근한 웜 양면 · 귀까지 덮는 빅사이즈 · 메리어트 호텔 선택 겨울 홈케어 10회차">
+  <div class="card-top">
+    <span class="round">10회차 · 12/26</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">😴</div>
+    <div class="body">
+      <h3 class="name">프로젝트슬립 여배우PICK 양면안대 빅사이즈 수면안대</h3>
+      <p class="desc">시원한 쿨 / 포근한 웜 양면 · 귀까지 덮는 빅사이즈 · 메리어트 호텔 선택</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">60,000원</s><span class="price">30,000원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">27,000원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/I6NcrVhO?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="프로젝트슬립 양털부츠양말 (수면양말 1위) 6색 · 무압박 밴드 · 미끄럼 방지 · 실내화 대용 겨울 홈케어 10회차">
+  <div class="card-top">
+    <span class="round">10회차 · 12/26</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🧦</div>
+    <div class="body">
+      <h3 class="name">프로젝트슬립 양털부츠양말 (수면양말 1위)</h3>
+      <p class="desc">6색 · 무압박 밴드 · 미끄럼 방지 · 실내화 대용</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">30,000원</s><span class="price">17,000원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">15,300원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/0DGgfGx9?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="톤28 홀리데이 패키지 바디오일 + 워시 + 괄사 기프트세트 회상 일랑일랑&amp;로즈마리 / 묵상 샌달우드&amp;패출리 중 택1 · 나무 괄사 포함 겨울 홈케어 9회차">
+  <div class="card-top">
+    <span class="round">9회차 · 12/25</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🛁</div>
+    <div class="body">
+      <h3 class="name">톤28 홀리데이 패키지 바디오일 + 워시 + 괄사 기프트세트</h3>
+      <p class="desc">회상 일랑일랑&amp;로즈마리 / 묵상 샌달우드&amp;패출리 중 택1 · 나무 괄사 포함</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">29,000원</s><span class="price">24,650원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">22,190원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/Li8YMnD3?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="더블유드레스룸 퍼퓸 핸드크림 30ml 3종 세트 화이트머스크 · 피치블라썸 · 에이프릴코튼 (쇼핑백 증정) 겨울 홈케어 9회차">
+  <div class="card-top">
+    <span class="round">9회차 · 12/25</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🧴</div>
+    <div class="body">
+      <h3 class="name">더블유드레스룸 퍼퓸 핸드크림 30ml 3종 세트</h3>
+      <p class="desc">화이트머스크 · 피치블라썸 · 에이프릴코튼 (쇼핑백 증정)</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">25,500원</s><span class="price">12,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">11,610원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/77zituwO?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["gift", "living"]' data-key="헤움 무광 티타임 세트 4p (고블렛 2 + 굽 접시 2) 우드 티포크 2p 증정 · 후기 5,764 · 위시 5만+ 연말 선물 살림/주방 8회차">
+  <div class="card-top">
+    <span class="round">8회차 · 12/24</span>
+    <span class="badges"><span class="badge cat">연말 선물</span><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🍽️</div>
+    <div class="body">
+      <h3 class="name">헤움 무광 티타임 세트 4p (고블렛 2 + 굽 접시 2)</h3>
+      <p class="desc">우드 티포크 2p 증정 · 후기 5,764 · 위시 5만+</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">36,500원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">33,500원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/dx60T8wI?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["gift", "living"]' data-key="데일리라이크 비숑&amp;푸들 핸들 플레이트 2p세트 손잡이 있는 앞접시 · 오리지널/윈터/러브 3종 · 2027 페이퍼 캘린더 증정 연말 선물 살림/주방 8회차">
+  <div class="card-top">
+    <span class="round">8회차 · 12/24</span>
+    <span class="badges"><span class="badge cat">연말 선물</span><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🐶</div>
+    <div class="body">
+      <h3 class="name">데일리라이크 비숑&amp;푸들 핸들 플레이트 2P세트</h3>
+      <p class="desc">손잡이 있는 앞접시 · 오리지널/윈터/러브 3종 · 2027 페이퍼 캘린더 증정</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">16,800원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">15,120원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/iiEPPhP7?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home", "desk"]' data-key="단미 온풍기 ptc 미니히터 무드등 (tht01 화이트) 54% 할인 · 무드등 겸용 미니 온풍기 · 찜 8,952 겨울 홈케어 책상템 7회차">
+  <div class="card-top">
+    <span class="round">7회차 · 12/23</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span><span class="badge cat">책상템</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🔥</div>
+    <div class="body">
+      <h3 class="name">단미 온풍기 PTC 미니히터 무드등 (THT01 화이트)</h3>
+      <p class="desc">54% 할인 · 무드등 겸용 미니 온풍기 · 찜 8,952</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">65,900원</s><span class="price">29,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">26,910원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/IUxvuRfC?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["desk"]' data-key="포켓몬스터 잠만보 usb 온열 마우스 패드 2027 미니 달력 증정 · 잠만보 온열 패드 책상템 7회차">
+  <div class="card-top">
+    <span class="round">7회차 · 12/23</span>
+    <span class="badges"><span class="badge cat">책상템</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">💤</div>
+    <div class="body">
+      <h3 class="name">포켓몬스터 잠만보 USB 온열 마우스 패드</h3>
+      <p class="desc">2027 미니 달력 증정 · 잠만보 온열 패드</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">15,800원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">14,220원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/EO4bQAhC?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["desk", "living"]' data-key="벤딕트 2in1 무선 청소기 미니 에어건 핸디 더스트픽 청소기 + 에어건 2in1 · 3종 노즐 증정 · 찜 1만+ 책상템 살림/주방 7회차">
+  <div class="card-top">
+    <span class="round">7회차 · 12/23</span>
+    <span class="badges"><span class="badge cat">책상템</span><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🧹</div>
+    <div class="body">
+      <h3 class="name">벤딕트 2in1 무선 청소기 미니 에어건 핸디 더스트픽</h3>
+      <p class="desc">청소기 + 에어건 2in1 · 3종 노즐 증정 · 찜 1만+</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">49,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">46,900원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/96BwsJ8H?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="사마도요 감성 무선 전기 티포트 드립포트 1.2l 본체 + 여과기 + 뚜껑 + 받침대 · 찜 1,825 살림/주방 6회차">
+  <div class="card-top">
+    <span class="round">6회차 · 12/22</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🫖</div>
+    <div class="body">
+      <h3 class="name">사마도요 감성 무선 전기 티포트 드립포트 1.2L</h3>
+      <p class="desc">본체 + 여과기 + 뚜껑 + 받침대 · 찜 1,825</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">34,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">31,900원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/G4N4dqzO?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="제니퍼룸 무드등 전기 드립포트 0.8l (4color) 39% 할인 · 무드등 겸용 드립포트 · 4컬러 살림/주방 6회차">
+  <div class="card-top">
+    <span class="round">6회차 · 12/22</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🫖</div>
+    <div class="body">
+      <h3 class="name">제니퍼룸 무드등 전기 드립포트 0.8L (4color)</h3>
+      <p class="desc">39% 할인 · 무드등 겸용 드립포트 · 4컬러</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">79,000원</s><span class="price">47,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">44,900원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/4eq2HxLk?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="단미 사각 멀티쿠커 2.5l (전기 찜기 세트) 16% 할인 · 멀티쿠커 + 전기 찜기 세트 · 찜 2만+ 살림/주방 6회차">
+  <div class="card-top">
+    <span class="round">6회차 · 12/22</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🍲</div>
+    <div class="body">
+      <h3 class="name">단미 사각 멀티쿠커 2.5L (전기 찜기 세트)</h3>
+      <p class="desc">16% 할인 · 멀티쿠커 + 전기 찜기 세트 · 찜 2만+</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">47,600원</s><span class="price">39,800원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">36,800원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/5D6nAz91?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="알로코리아 저주파 목 어깨 마사지기 리모콘·패치 포함 · 후기 3,512 겨울 홈케어 5회차">
+  <div class="card-top">
+    <span class="round">5회차 · 12/21</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">💆</div>
+    <div class="body">
+      <h3 class="name">알로코리아 저주파 목 어깨 마사지기</h3>
+      <p class="desc">리모콘·패치 포함 · 후기 3,512</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">39,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">36,900원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/TTBciSkx?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="오아 허그워머 무선 온열 찜질기 (허리/배) 17% 할인 · 허리·배 온열 찜질기 겨울 홈케어 5회차">
+  <div class="card-top">
+    <span class="round">5회차 · 12/21</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">♨️</div>
+    <div class="body">
+      <h3 class="name">오아 허그워머 무선 온열 찜질기 (허리/배)</h3>
+      <p class="desc">17% 할인 · 허리·배 온열 찜질기</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">34,900원</s><span class="price">28,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">26,010원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/oIdC1nw9?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="모리츠 양한마리 충전식 온수 발 찜질기 25% 할인 · 충전식 온수 발 찜질기 겨울 홈케어 5회차">
+  <div class="card-top">
+    <span class="round">5회차 · 12/21</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🦶</div>
+    <div class="body">
+      <h3 class="name">모리츠 양한마리 충전식 온수 발 찜질기</h3>
+      <p class="desc">25% 할인 · 충전식 온수 발 찜질기</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">26,900원</s><span class="price">20,000원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">18,000원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/W3nR6P0N?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="단미 휴대용 미니 라면포트 멀티쿠커 (da-ek05) 10% 할인 · 휴대용 미니 라면포트 살림/주방 4회차">
+  <div class="card-top">
+    <span class="round">4회차 · 12/20</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🍜</div>
+    <div class="body">
+      <h3 class="name">단미 휴대용 미니 라면포트 멀티쿠커 (da-ek05)</h3>
+      <p class="desc">10% 할인 · 휴대용 미니 라면포트</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">28,900원</s><span class="price">25,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">23,310원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/tphRK2Xq?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="아이르 고밀도 5mm 극세사 밍크담요 (소형 1+1) 11% 할인 · 소형 1+1 · 후기 864 겨울 홈케어 4회차">
+  <div class="card-top">
+    <span class="round">4회차 · 12/20</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🛌</div>
+    <div class="body">
+      <h3 class="name">아이르 고밀도 5mm 극세사 밍크담요 (소형 1+1)</h3>
+      <p class="desc">11% 할인 · 소형 1+1 · 후기 864</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">16,900원</s><span class="price">14,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">13,410원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/NC0Yiq5S?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="알리사 6중날 보풀제거기 선물패키지 (v03-d) 15% 할인 · 6중날 보풀제거기 선물패키지 살림/주방 4회차">
+  <div class="card-top">
+    <span class="round">4회차 · 12/20</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🧶</div>
+    <div class="body">
+      <h3 class="name">알리사 6중날 보풀제거기 선물패키지 (V03-D)</h3>
+      <p class="desc">15% 할인 · 6중날 보풀제거기 선물패키지</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">28,390원</s><span class="price">24,130원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">21,710원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/TQDJey1a?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="오셀픽 오브제 빨아쓰는 규조토 발매트 (m 40×60) 41% 할인 · 빨아쓰는 규조토 발매트 살림/주방 3회차">
+  <div class="card-top">
+    <span class="round">3회차 · 12/19</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🛁</div>
+    <div class="body">
+      <h3 class="name">오셀픽 오브제 빨아쓰는 규조토 발매트 (M 40×60)</h3>
+      <p class="desc">41% 할인 · 빨아쓰는 규조토 발매트</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">23,900원</s><span class="price">13,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">12,510원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/BuEQbPDz?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="클린디 휴대용 무선 칫솔살균기 cl-403 윈디 5색 · 휴대용 무선 칫솔살균기 · 후기 267 살림/주방 3회차">
+  <div class="card-top">
+    <span class="round">3회차 · 12/19</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🪥</div>
+    <div class="body">
+      <h3 class="name">클린디 휴대용 무선 칫솔살균기 CL-403 윈디</h3>
+      <p class="desc">5색 · 휴대용 무선 칫솔살균기 · 후기 267</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">32,800원</span></div>
+      
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/X5s7xFJe?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="보아르 스위프클링 유선 이불 침구청소기 14% 할인 · uv 살균 진드기 쇼파·침대·카페트 청소기 겨울 홈케어 3회차">
+  <div class="card-top">
+    <span class="round">3회차 · 12/19</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🛏️</div>
+    <div class="body">
+      <h3 class="name">보아르 스위프클링 유선 이불 침구청소기</h3>
+      <p class="desc">14% 할인 · UV 살균 진드기 쇼파·침대·카페트 청소기</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">46,900원</s><span class="price">39,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">35,910원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/TB3h7GNB?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="한일의료기 탄소열선 카본 물세탁 고급형 전기요 17% 할인 · 물세탁 가능한 탄소열선 전기요 겨울 홈케어 2회차">
+  <div class="card-top">
+    <span class="round">2회차 · 12/18</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🛌</div>
+    <div class="body">
+      <h3 class="name">한일의료기 탄소열선 카본 물세탁 고급형 전기요</h3>
+      <p class="desc">17% 할인 · 물세탁 가능한 탄소열선 전기요</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">39,900원</s><span class="price">33,000원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">29,700원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/6AEWEUFy?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["desk"]' data-key="뮤란드 맥세이프 3 in 1 무드등 고속 무선충전기 qi2 19% 할인 · 무드등 겸용 3in1 맥세이프 고속 무선충전기 책상템 2회차">
+  <div class="card-top">
+    <span class="round">2회차 · 12/18</span>
+    <span class="badges"><span class="badge cat">책상템</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🔋</div>
+    <div class="body">
+      <h3 class="name">뮤란드 맥세이프 3 IN 1 무드등 고속 무선충전기 QI2</h3>
+      <p class="desc">19% 할인 · 무드등 겸용 3in1 맥세이프 고속 무선충전기</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">49,800원</s><span class="price">39,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">35,910원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/KoLxyxQN?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home", "gift"]' data-key="아스파시아 월간생일화지음 비건 디퓨저 선물세트 200ml + 페이퍼플라워 + 마그넷 · 후기 2,613 겨울 홈케어 연말 선물 2회차">
+  <div class="card-top">
+    <span class="round">2회차 · 12/18</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span><span class="badge cat">연말 선물</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🌸</div>
+    <div class="body">
+      <h3 class="name">아스파시아 월간생일화지음 비건 디퓨저 선물세트</h3>
+      <p class="desc">200mL + 페이퍼플라워 + 마그넷 · 후기 2,613</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><span class="price">24,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">22,410원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/fV7vF31z?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home", "desk"]' data-key="오아 듀얼미스트 무선 미니 가습기 후기 1,208 · 무선 미니 가습기 겨울 홈케어 책상템 1회차">
+  <div class="card-top">
+    <span class="round">1회차 · 12/17</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span><span class="badge cat">책상템</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">💧</div>
+    <div class="body">
+      <h3 class="name">오아 듀얼미스트 무선 미니 가습기</h3>
+      <p class="desc">후기 1,208 · 무선 미니 가습기</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">29,900원</s><span class="price">27,800원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">25,020원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/g8gBOQeB?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["home"]' data-key="부이 붕어빵 손난로 후기 1,055 · 붕어빵 모양 손난로 겨울 홈케어 1회차">
+  <div class="card-top">
+    <span class="round">1회차 · 12/17</span>
+    <span class="badges"><span class="badge cat">겨울 홈케어</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🍞</div>
+    <div class="body">
+      <h3 class="name">부이 붕어빵 손난로</h3>
+      <p class="desc">후기 1,055 · 붕어빵 모양 손난로</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">27,900원</s><span class="price">24,900원</span></div>
+      <div class="max"><span class="max-label">최대혜택가</span><span class="max-val">21,410원</span></div>
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/tmIG8DRx?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+<article class="card" data-tags='["living"]' data-key="센느파리 클래식 텀블러 500ml + 스트로우 set 49% 할인 · 500ml 텀블러 + 스트로우 세트 · 후기 80 살림/주방 1회차">
+  <div class="card-top">
+    <span class="round">1회차 · 12/17</span>
+    <span class="badges"><span class="badge cat">살림/주방</span></span>
+  </div>
+  <div class="card-main">
+    <div class="thumb" aria-hidden="true">🥤</div>
+    <div class="body">
+      <h3 class="name">센느파리 클래식 텀블러 500ml + 스트로우 SET</h3>
+      <p class="desc">49% 할인 · 500ml 텀블러 + 스트로우 세트 · 후기 80</p>
+    </div>
+  </div>
+  <div class="price-row">
+    <div class="pricing">
+      <div class="sale"><s class="orig">59,000원</s><span class="price">29,800원</span></div>
+      
+    </div>
+    <a class="go" href="https://gift-link.kakao.com/c/HUlBiptH?input_channel_id=20039" target="_blank" rel="noopener">보러가기 <span aria-hidden="true">→</span></a>
+  </div>
+</article>
+  </main>
+
+  <div class="empty" id="empty">
+    <div class="big">🔎</div>
+    <b>찾는 상품이 없어요</b>
+    다른 검색어나 카테고리로 찾아보세요.
+  </div>
+
+  <footer>
+    <div class="links">
+      <a href="https://www.youtube.com/@tinaddubu" target="_blank" rel="noopener">▶ 유튜브 @tinaddubu</a>
+      <a href="https://www.instagram.com/ju.sijeom/" target="_blank" rel="noopener">◎ 인스타 @ju.sijeom</a>
+    </div>
+    <p>이 페이지의 일부 링크는 카카오톡 선물하기 큐레이터 활동의 일환으로, 일정액의 수수료를 제공받습니다.</p>
+    <p>가격·할인·최대혜택가는 카카오톡 선물하기 사정에 따라 달라질 수 있어요. 구매 전 상품 페이지에서 최종 금액을 꼭 확인해 주세요.</p>
+    <p class="fine">© 티나뚜부 · 생활템 링크 모음</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var list = document.getElementById('list');
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.card'));
+  var q = document.getElementById('q');
+  var searchBox = document.getElementById('searchBox');
+  var clearBtn = document.getElementById('clearBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var countEl = document.getElementById('count');
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function apply(){
+    var term = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(c){
+      var tags = c.dataset.tags || '[]';
+      var catOk = activeCat === 'all' || tags.indexOf('"' + activeCat + '"') !== -1;
+      var keyOk = !term || (c.dataset.key || '').indexOf(term) !== -1;
+      var ok = catOk && keyOk;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    countEl.innerHTML = '총 <b>' + shown + '</b>개 상품';
+    empty.classList.toggle('show', shown === 0);
+    searchBox.classList.toggle('has-val', q.value.length > 0);
+  }
+
+  q.addEventListener('input', apply);
+  q.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ q.blur(); } });
+  clearBtn.addEventListener('click', function(){ q.value=''; q.focus(); apply(); });
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      activeCat = ch.dataset.cat;
+      chips.forEach(function(x){ x.classList.toggle('active', x === ch); });
+      apply();
+    });
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
